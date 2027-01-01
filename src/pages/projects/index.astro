@@ -1,0 +1,20 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const items = [
+  { type: 'Independent engineering project · In development', title: 'SecureCloud Platform', body: 'A practical secure cloud and platform engineering build covering AWS architecture, Terraform-based infrastructure, Kubernetes workloads, security controls, CI/CD, observability and resilience.', tags: ['AWS', 'Terraform', 'Kubernetes', 'DevSecOps'], href: '/projects/securecloud/' },
+  { type: 'Enterprise engineering experience', title: 'Container security & vulnerability management', body: 'Experience with container image security, vulnerability assessment, findings review and remediation coordination in enterprise engineering environments.', tags: ['Anchore', 'Tenable', 'Container Security'], href: '/projects/container-security/' },
+  { type: 'Enterprise engineering experience', title: 'Disaster recovery & resilience', body: 'Recovery automation, failover workflows and controlled failure testing using chaos engineering practices.', tags: ['Python', 'Shell', 'Gremlin', 'AWS'], href: '/projects/resilience/' },
+  { type: 'Enterprise engineering experience', title: 'Infrastructure & cloud migration', body: 'Infrastructure automation and on-premises to AWS migration initiatives using reusable IaC approaches and AWS migration services.', tags: ['Terraform', 'CloudFormation', 'DMS', 'DataSync'], href: '/projects/cloud-migration/' }
+];
+---
+<Layout title="Selected work | Kripanshu Dubey" description="Selected cloud, platform, security and resilience engineering projects and experience." active="projects">
+  <main id="main">
+    <section class="page-hero"><div class="shell page-heading"><span class="eyebrow">Selected work / Engineering portfolio</span><h1>Systems, platforms and engineering decisions.</h1><p class="lead">A curated view of independent implementation and enterprise engineering experience. Each case study is explicit about its context and evidence.</p></div></section>
+    <section class="content-section"><div class="shell">
+      <div class="notice" style="margin-bottom:24px">Independent project work is distinguished from enterprise experience. Enterprise case studies describe the scope of experience without disclosing confidential implementation details or implying sole ownership.</div>
+      <div class="case-grid">
+        {items.map((p) => <article class="case-card"><span class="work-type">{p.type}</span><h2>{p.title}</h2><p>{p.body}</p><div class="tag-list">{p.tags.map((t) => <span class="tag">{t}</span>)}</div><a href={p.href}>Read project overview ↗</a></article>)}
+      </div>
+    </div></section>
+  </main>
+</Layout>
