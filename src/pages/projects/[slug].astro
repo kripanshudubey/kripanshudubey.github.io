@@ -32,6 +32,10 @@ const projects = {
 };
 const project = projects[Astro.params.slug];
 if (!project) throw new Error('Unknown project');
+
+export function getStaticPaths() {
+  return ['securecloud', 'container-security', 'resilience', 'cloud-migration'].map((slug) => ({ params: { slug } }));
+}
 ---
 <Layout title={project.title + ' | Kripanshu Dubey'} description={project.lead} active="projects">
   <main id="main">
@@ -42,7 +46,3 @@ if (!project) throw new Error('Unknown project');
     </div></section>
   </main>
 </Layout>
----
-export function getStaticPaths() {
-  return ['securecloud', 'container-security', 'resilience', 'cloud-migration'].map((slug) => ({ params: { slug } }));
-}
