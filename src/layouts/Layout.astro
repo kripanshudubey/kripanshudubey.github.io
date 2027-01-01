@@ -1,49 +1,70 @@
-
 ---
 import '../styles/global.css';
 
 interface Props {
   title?: string;
   description?: string;
+  active?: string;
 }
 
 const {
-  title = 'Kripanshu Dubey | Senior Cloud, Platform & Security Engineering',
-  description = 'Kripanshu Dubey — Senior technical leader with 12+ years of experience across cloud engineering, platform engineering, cloud security, DevSecOps and enterprise infrastructure.'
+  title = 'Kripanshu Dubey — Cloud, Platform & Security Engineering',
+  description = 'Senior technical engineering professional with 12+ years across cloud platforms, infrastructure, security engineering and production resilience.',
+  active = ''
 } = Astro.props;
 
+const nav = [
+  { href: '/', label: 'Overview', key: 'home' },
+  { href: '/about/', label: 'About', key: 'about' },
+  { href: '/experience/', label: 'Experience', key: 'experience' },
+  { href: '/projects/', label: 'Selected work', key: 'projects' },
+  { href: '/contact/', label: 'Contact', key: 'contact' }
+];
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
 ---
-
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
-
-    <meta name="theme-color" content="#0b1220" />
+    <meta name="theme-color" content="#090d14" />
     <meta name="description" content={description} />
-
     <link rel="canonical" href={canonicalURL} />
-
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="en_IN" />
-
-    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate icon" href="/favicon.ico" />
-
     <title>{title}</title>
   </head>
-
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="wordmark" href="/" aria-label="Kripanshu Dubey home">KD<span> / </span>ENGINEERING</a>
+        <nav aria-label="Main navigation" class="primary-nav">
+          {nav.map((item) => <a href={item.href} class:list={{ active: active === item.key }} aria-current={active === item.key ? 'page' : undefined}>{item.label}</a>)}
+        </nav>
+        <a class="header-cta" href="/Kripanshu_Dubey_CV.pdf">CV <span>↗</span></a>
+      </div>
+    </header>
     <slot />
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div><a class="wordmark" href="/">KD<span> / </span>ENGINEERING</a><p>Cloud · Platform · Security</p></div>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/kripanshu-dubey-602539100/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/kripanshudubey" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:learn.dev.grow@gmail.com">Email ↗</a>
+        </div>
+        <small>© {new Date().getFullYear()} Kripanshu Dubey. Built with intent.</small>
+      </div>
+    </footer>
   </body>
 </html>
