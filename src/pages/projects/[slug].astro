@@ -1,0 +1,48 @@
+---
+import Layout from '../../layouts/Layout.astro';
+const projects = {
+  securecloud: {
+    title: 'SecureCloud Platform',
+    type: 'Independent engineering project · In development',
+    lead: 'A hands-on platform engineering initiative to design and implement a secure, repeatable cloud foundation with operational controls built into the delivery lifecycle.',
+    focus: ['AWS account and network architecture', 'Terraform modules and infrastructure lifecycle', 'Kubernetes workloads and platform foundations', 'CI/CD security and policy validation', 'Observability, resilience and cost awareness'],
+    status: 'This project is actively being developed. Architecture diagrams, implementation details, test evidence and decisions will be published as each capability is built and validated.'
+  },
+  'container-security': {
+    title: 'Container security & vulnerability management',
+    type: 'Enterprise engineering experience',
+    lead: 'Experience supporting container image security and vulnerability management across enterprise engineering environments.',
+    focus: ['Container image assessment using Anchore and anchorectl', 'Vulnerability assessment using Tenable', 'Review and triage of security findings', 'Coordination with engineering teams on remediation', 'Security validation within delivery workflows'],
+    status: 'This is a summary of enterprise experience, not a standalone public implementation. Confidential system details and internal metrics are intentionally excluded.'
+  },
+  resilience: {
+    title: 'Disaster recovery & resilience',
+    type: 'Enterprise engineering experience',
+    lead: 'Experience contributing to recovery automation and engineering resilience initiatives, including failover workflows and controlled failure testing.',
+    focus: ['Python and shell-based recovery automation', 'Failover and recovery workflow engineering', 'AWS infrastructure and deployment automation', 'Controlled failure testing and chaos engineering practices', 'Operational learning around service continuity'],
+    status: 'This is a summary of enterprise experience. Detailed architecture and results are not published where they could disclose confidential systems or information.'
+  },
+  'cloud-migration': {
+    title: 'Infrastructure & cloud migration',
+    type: 'Enterprise engineering experience',
+    lead: 'Experience across infrastructure automation and on-premises to AWS migration initiatives.',
+    focus: ['Reusable Terraform and CloudFormation approaches', 'AWS Database Migration Service (DMS)', 'AWS DataSync and Migration Hub', 'Cloud infrastructure delivery and operational visibility', 'CloudWatch and Akamai monitoring'],
+    status: 'This is a summary of enterprise experience. Specific customer architecture, migration volumes and business outcomes are not claimed here.'
+  }
+};
+const project = projects[Astro.params.slug];
+if (!project) throw new Error('Unknown project');
+
+export function getStaticPaths() {
+  return ['securecloud', 'container-security', 'resilience', 'cloud-migration'].map((slug) => ({ params: { slug } }));
+}
+---
+<Layout title={project.title + ' | Kripanshu Dubey'} description={project.lead} active="projects">
+  <main id="main">
+    <section class="page-hero"><div class="shell page-heading"><a class="text-link" href="/projects/">← All selected work</a><p class="eyebrow" style="margin-top:28px">{project.type}</p><h1>{project.title}</h1><p class="lead">{project.lead}</p></div></section>
+    <section class="content-section"><div class="shell split">
+      <div><span class="eyebrow">Scope / Focus areas</span><h2>What this work covers.</h2></div>
+      <div class="prose"><ul>{project.focus.map((f) => <li>{f}</li>)}</ul><h2>Evidence and context</h2><p>{project.status}</p><div class="notice">This page will be expanded with diagrams, implementation notes and evidence where they can be shared accurately and responsibly.</div><div style="margin-top:30px"><a class="button quiet" href="/projects/">Back to selected work ↗</a></div></div>
+    </div></section>
+  </main>
+</Layout>

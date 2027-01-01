@@ -1,0 +1,24 @@
+---
+import Layout from '../layouts/Layout.astro';
+const roles = [
+  { company: 'Flexton · Client: eBay', role: 'SecDevOps Engineer', period: 'June 2026 – Present', body: 'Worked across Kubernetes and Linux-based environments supporting enterprise container security and platform operations. Work included Anchore and anchorectl for image security, Tenable for vulnerability assessment, Terraform and CI/CD workflows for infrastructure and delivery automation, and production monitoring with PromQL, Grafana and Splunk.' },
+  { company: 'Independent', role: 'Freelance DevOps Consultant', period: 'February 2024 – May 2026', body: 'Worked on cloud infrastructure automation and on-premises to AWS migration initiatives. Developed reusable infrastructure-as-code approaches using Terraform and CloudFormation, and worked with AWS migration services including DMS, DataSync and Migration Hub. Also supported operational visibility through CloudWatch and Akamai monitoring.' },
+  { company: 'Thermo Fisher Scientific', role: 'Senior IT Security Engineer', period: 'August 2022 – February 2024', body: 'Contributed to DevSecOps engineering and AWS platform initiatives across the Asia-Pacific region. Work included golden image engineering, configuration management and CI/CD improvement initiatives, including evaluation of GitHub Actions and AWS deployment services. Provided technical guidance and coordinated engineering activities across regional teams.' },
+  { company: 'American Express', role: 'Engineer I – DevOps', period: 'May 2021 – July 2022', body: 'Worked on Jenkins-based CI/CD pipelines and AWS infrastructure delivery, including Sentinel policy templates for infrastructure governance. Supported production deployments and troubleshooting across container and cloud environments, including Docker Swarm, EKS and OpenStack.' },
+  { company: 'Fidelity Investments', role: 'Lead Software Engineering – DevOps', period: 'April 2018 – April 2021', body: 'Contributed to disaster recovery and engineering resilience initiatives, including controlled failure testing and chaos engineering using Gremlin. Worked across AWS infrastructure, deployment automation and containerisation, using Python and shell scripting to improve engineering workflows.' },
+  { company: 'Appnomic Systems', role: 'Automation Engineer', period: 'March 2015 – April 2018', body: 'Developed automation for enterprise disaster recovery workflows, including failover and recovery operations using Python and shell scripting. Contributed to automated recovery solutions supporting service continuity for enterprise and banking environments.' },
+  { company: 'I Deliver Solutions', role: 'Linux & UNIX System Administrator', period: 'August 2013 – January 2015', body: 'Supported enterprise Linux and UNIX infrastructure in production environments. Responsibilities included system administration, operational monitoring, production troubleshooting, service continuity and coordinating operational support activities.' }
+];
+---
+<Layout title="Experience | Kripanshu Dubey" description="Career history across cloud infrastructure, DevOps, platform security and enterprise resilience." active="experience">
+  <main id="main">
+    <section class="page-hero"><div class="shell page-heading"><span class="eyebrow">Experience / Career history</span><h1>12+ years across enterprise engineering.</h1><p class="lead">A career spanning infrastructure operations, automation, cloud platforms, DevSecOps, container security and resilience engineering.</p></div></section>
+    <section class="content-section"><div class="shell">
+      <div class="timeline">
+        {roles.map((r) => <article class="timeline-item"><div><div class="timeline-date">{r.period}</div><div class="timeline-company">{r.company}</div></div><div><h2>{r.role}</h2><p>{r.body}</p></div></article>)}
+      </div>
+      <div class="notice" style="margin-top:30px">Role descriptions focus on technical work and collaboration. Formal people-management, budget ownership and other responsibilities are not implied unless explicitly stated.</div>
+      <div style="margin-top:32px"><a class="button primary" href="/Kripanshu_Dubey_CV.pdf">Download full CV ↓</a></div>
+    </div></section>
+  </main>
+</Layout>
