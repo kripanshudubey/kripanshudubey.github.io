@@ -6,7 +6,7 @@ const projects = {
     type: 'Independent engineering project · In development',
     lead: 'A hands-on platform engineering initiative to design and implement a secure, repeatable cloud foundation with operational controls built into the delivery lifecycle.',
     focus: ['AWS account and network architecture', 'Terraform modules and infrastructure lifecycle', 'Kubernetes workloads and platform foundations', 'CI/CD security and policy validation', 'Observability, resilience and cost awareness'],
-    status: 'This project is actively being developed. Architecture diagrams, implementation details, test evidence and decisions will be published as each capability is built and validated.'
+    status: 'Design baseline documented. Implementation has not yet been claimed. The project will progress through local platform foundations, infrastructure as code, secure delivery and operational validation. Each capability will be marked complete only after it has been executed and evidenced.'
   },
   'container-security': {
     title: 'Container security & vulnerability management',
@@ -42,7 +42,7 @@ export function getStaticPaths() {
     <section class="page-hero"><div class="shell page-heading"><a class="text-link" href="/projects/">← All selected work</a><p class="eyebrow" style="margin-top:28px">{project.type}</p><h1>{project.title}</h1><p class="lead">{project.lead}</p></div></section>
     <section class="content-section"><div class="shell split">
       <div><span class="eyebrow">Scope / Focus areas</span><h2>What this work covers.</h2></div>
-      <div class="prose"><ul>{project.focus.map((f) => <li>{f}</li>)}</ul><h2>Evidence and context</h2><p>{project.status}</p><div class="notice">This page will be expanded with diagrams, implementation notes and evidence where they can be shared accurately and responsibly.</div><div style="margin-top:30px"><a class="button quiet" href="/projects/">Back to selected work ↗</a></div></div>
+      <div class="prose"><ul>{project.focus.map((f) => <li>{f}</li>)}</ul><h2>Evidence and context</h2><p>{project.status}</p><div class="notice">Project status is reported conservatively: planned, implemented and validated are separate states. No production deployment or completed control is claimed at this stage.</div><p><a class="text-link" href="https://github.com/kripanshudubey/kripanshudubey.github.io/blob/feature/securecloud-project-charter/docs/securecloud/PROJECT-CHARTER.md" target="_blank" rel="noopener noreferrer">Read the project charter and evidence standard ↗</a></p><div style="margin-top:30px"><a class="button quiet" href="/projects/">Back to selected work ↗</a></div></div>
     </div></section>
   </main>
 </Layout>
