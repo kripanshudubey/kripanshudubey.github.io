@@ -1,0 +1,372 @@
+
+---
+import Layout from '../layouts/Layout.astro';
+
+const capabilities = [
+  {
+    number: '01',
+    title: 'Cloud & Platform Engineering',
+    description:
+      'Designing, automating and operating cloud infrastructure and container platforms. Focused on infrastructure as code, repeatable deployments, platform operations and production reliability.',
+    tags: [
+      'AWS',
+      'Kubernetes',
+      'Terraform',
+      'CloudFormation',
+      'Linux / UNIX',
+      'Infrastructure as Code'
+    ]
+  },
+  {
+    number: '02',
+    title: 'Cloud Security & DevSecOps',
+    description:
+      'Embedding security validation into engineering workflows through container image scanning, vulnerability assessment, remediation coordination and policy-driven delivery controls.',
+    tags: [
+      'Anchore',
+      'Tenable',
+      'Container Security',
+      'Vulnerability Management',
+      'Security Automation',
+      'CI/CD Security'
+    ]
+  },
+  {
+    number: '03',
+    title: 'Reliability & Technical Leadership',
+    description:
+      'Improving engineering outcomes through technical recommendations, implementation guidance, disaster recovery automation, resilience testing and cross-functional delivery.',
+    tags: [
+      'Disaster Recovery',
+      'Chaos Engineering',
+      'CI/CD',
+      'Prometheus',
+      'Grafana',
+      'Technical Leadership'
+    ]
+  }
+];
+
+const experience = [
+  {
+    company: 'Flexton · Client: eBay',
+    role: 'SecDevOps Engineer',
+    period: 'June 2026 – Present',
+    description:
+      'Worked across Kubernetes and Linux-based environments supporting enterprise container security and platform operations. Worked with Anchore and anchorectl for image security, Tenable for vulnerability assessment, and Terraform and CI/CD workflows for infrastructure and delivery automation. Also contributed to production monitoring using PromQL, Grafana and Splunk, alongside Linux and EDB operational activities.'
+  },
+  {
+    company: 'Independent',
+    role: 'Freelance DevOps Consultant',
+    period: 'February 2024 – May 2026',
+    description:
+      'Worked on cloud infrastructure automation and on-premises to AWS migration initiatives. Developed reusable infrastructure-as-code approaches using Terraform and CloudFormation, and worked with AWS migration services including DMS, DataSync and Migration Hub. Also supported operational visibility through CloudWatch and Akamai monitoring.'
+  },
+  {
+    company: 'Thermo Fisher Scientific',
+    role: 'Senior IT Security Engineer',
+    period: 'August 2022 – February 2024',
+    description:
+      'Contributed to DevSecOps engineering and AWS platform initiatives across the Asia-Pacific region. Worked on golden image engineering, configuration management and CI/CD improvement initiatives, including evaluation of GitHub Actions and AWS deployment services. Provided technical guidance and coordinated engineering activities across regional teams.'
+  },
+  {
+    company: 'American Express',
+    role: 'Engineer I – DevOps',
+    period: 'May 2021 – July 2022',
+    description:
+      'Worked on Jenkins-based CI/CD pipelines and AWS infrastructure delivery, including the use of Sentinel policy templates for infrastructure governance. Supported production deployments and troubleshooting across container and cloud environments, including Docker Swarm, EKS and OpenStack.'
+  },
+  {
+    company: 'Fidelity Investments',
+    role: 'Lead Software Engineering – DevOps',
+    period: 'April 2018 – April 2021',
+    description:
+      'Contributed to disaster recovery and engineering resilience initiatives, including controlled failure testing and chaos engineering using Gremlin. Worked across AWS infrastructure, deployment automation and containerisation, using Python and shell scripting to improve engineering workflows.'
+  },
+  {
+    company: 'Appnomic Systems',
+    role: 'Automation Engineer',
+    period: 'March 2015 – April 2018',
+    description:
+      'Developed automation for enterprise disaster recovery workflows, including failover and recovery operations using Python and shell scripting. Contributed to automated recovery solutions supporting service continuity for enterprise and banking environments.'
+  },
+  {
+    company: 'I Deliver Solutions',
+    role: 'Linux & UNIX System Administrator',
+    period: 'August 2013 – January 2015',
+    description:
+      'Supported enterprise Linux and UNIX infrastructure in production environments. Responsibilities included system administration, operational monitoring, production troubleshooting, service continuity and coordinating operational support activities.'
+  }
+];
+
+const projects = [
+  {
+    type: 'Independent engineering project · In development',
+    title: 'SecureCloud Platform',
+    description:
+      'An independently developed secure cloud and platform engineering initiative. The project is being built to demonstrate AWS architecture, Terraform-based infrastructure automation, Kubernetes workloads, security controls, CI/CD integration, observability and operational resilience. Architecture decisions and implementation evidence will be documented as the project progresses.',
+    tags: ['AWS', 'Terraform', 'Kubernetes', 'DevSecOps']
+  },
+  {
+    type: 'Enterprise engineering experience',
+    title: 'Container Security & Vulnerability Management',
+    description:
+      'Enterprise experience working with container image security and vulnerability management. Includes Anchore and anchorectl operations, Tenable vulnerability assessment, review of security findings and coordination with engineering teams on remediation and delivery validation.',
+    tags: ['Anchore', 'Tenable', 'Kubernetes', 'Security Validation']
+  },
+  {
+    type: 'Enterprise engineering experience',
+    title: 'Disaster Recovery & Chaos Engineering',
+    description:
+      'Experience contributing to automated disaster recovery and resilience engineering initiatives. Includes Python and shell-based recovery automation, failover workflows and controlled failure testing using chaos engineering practices to examine system resilience.',
+    tags: ['Gremlin', 'Python', 'Automation', 'AWS', 'Resilience']
+  },
+  {
+    type: 'Enterprise engineering experience',
+    title: 'Infrastructure & Cloud Migration',
+    description:
+      'Experience across infrastructure automation and on-premises to AWS migration initiatives. Worked with reusable Terraform and CloudFormation approaches, AWS migration services and operational monitoring to support cloud infrastructure delivery.',
+    tags: ['Terraform', 'CloudFormation', 'AWS', 'DMS', 'DataSync']
+  }
+];
+---
+
+<Layout>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="hero" id="top">
+    <div class="nav-wrap">
+      <nav class="container nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Kripanshu Dubey home">
+          KD<span>.</span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#expertise">Expertise</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a class="nav-cta" href="#contact">Let's connect</a>
+        </div>
+      </nav>
+    </div>
+
+    <div class="container hero-content">
+      <div>
+        <div class="availability">
+          Available for senior engineering opportunities
+        </div>
+
+        <p class="eyebrow hero-eyebrow">
+          Cloud · Platform · Security
+        </p>
+
+        <h1>
+          Engineering secure platforms.
+          <br />
+          <span>Building what lasts.</span>
+        </h1>
+
+        <p class="hero-lead">
+          I'm Kripanshu Dubey — a senior cloud, platform and security
+          engineering professional with 12+ years of experience across
+          enterprise infrastructure, DevSecOps, cloud security and
+          production resilience.
+        </p>
+
+        <p class="hero-lead secondary-lead">
+          I bring hands-on engineering experience, technical problem-solving
+          and cross-team collaboration to complex platform and infrastructure
+          challenges — translating technical recommendations into practical
+          engineering outcomes.
+        </p>
+        <div class="hero-actions">
+          <a class="button-primary" href="#projects">
+            Explore my work →
+          </a>
+          <a
+            class="button-secondary"
+            href="/Kripanshu_Dubey_CV.pdf"
+            download="Kripanshu_Dubey_CV.pdf"
+          >
+            Download CV ↓
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a
+            href="https://www.linkedin.com/in/kripanshu-dubey-602539100/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+          <a
+            href="https://github.com/kripanshudubey"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+        </div>
+      </div>
+
+      <aside class="hero-aside">
+        <div class="aside-label">Engineering profile</div>
+
+        <h3>
+          From infrastructure foundations to secure, resilient platforms.
+        </h3>
+
+        <div class="hero-stat">
+          <strong>12+ years</strong>
+          <span>Enterprise engineering experience</span>
+        </div>
+
+        <div class="hero-stat">
+          <strong>Cloud + Security</strong>
+          <span>Platform engineering, automation and DevSecOps</span>
+        </div>
+
+        <div class="hero-stat">
+          <strong>Technical leadership</strong>
+          <span>Engineering guidance, recommendations and delivery</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="trust-strip">
+    <div class="container trust-inner">
+      <span class="trust-label">SELECTED ENTERPRISE EXPERIENCE</span>
+      <span class="trust-name">eBay</span>
+      <span class="trust-name">Fidelity Investments</span>
+      <span class="trust-name">American Express</span>
+      <span class="trust-name">Thermo Fisher Scientific</span>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="section" id="expertise">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Technical capabilities</span>
+          <h2>Engineering across the platform lifecycle.</h2>
+          <p>
+            Bringing infrastructure, security and reliability together —
+            from foundational automation to production operations.
+          </p>
+        </div>
+
+        <div class="capabilities">
+          {capabilities.map((item) => (
+            <article class="capability">
+              <span class="capability-number">
+                {item.number} / CAPABILITY
+              </span>
+
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+
+              <div class="tags">
+                {item.tags.map((tag) => (
+                  <span class="tag">{tag}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Career journey</span>
+          <h2>Experience built in complex environments.</h2>
+          <p>
+            More than a decade of engineering experience spanning cloud
+            platforms, security automation, infrastructure reliability
+            and enterprise delivery.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          {experience.map((item) => (
+            <article class="experience-item">
+              <span class="company">{item.company}</span>
+              <h3>{item.role}</h3>
+              <p class="experience-period">{item.period}</p>
+              <p>{item.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Selected engineering work</span>
+          <h2>Systems, platforms and resilience.</h2>
+          <p>
+            Enterprise engineering experience alongside independently
+            developed projects. Case studies will document architecture,
+            implementation, technical decisions and supporting evidence.
+          </p>
+        </div>
+
+        <div class="projects">
+          {projects.map((project, index) => (
+            <article class:list={['project', { featured: index === 0 }]}>
+              <span class="project-type">{project.type}</span>
+              <h3>{project.title}</h3>
+              <p>{project.description}</p>
+
+              <div class="tags">
+                {project.tags.map((tag) => (
+                  <span class="tag">{tag}</span>
+                ))}
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Start a conversation</span>
+
+          <h2>
+            Building something challenging? Let's talk engineering.
+          </h2>
+
+          <p>
+            Open to senior and technical leadership opportunities across
+            cloud engineering, platform engineering, DevSecOps and cloud
+            security in India and internationally.
+          </p>
+
+          <p class="contact-location">
+            Bengaluru, India · Open to international opportunities
+          </p>
+        </div>
+
+        <a
+          class="button-primary"
+          href="mailto:learn.dev.grow@gmail.com"
+        >
+          Get in touch →
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© {new Date().getFullYear()} Kripanshu Dubey</span>
+      <span>Cloud · Platform · Security Engineering</span>
+    </div>
+  </footer>
+</Layout>
